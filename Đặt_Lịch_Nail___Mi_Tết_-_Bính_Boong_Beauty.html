@@ -1,0 +1,1223 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bính Boong Beauty - Đặt Lịch Nail & Mi Đón Tết</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        burgundy: {
+                            50: '#fdf2f3',
+                            100: '#fae5e7',
+                            200: '#f3cfd3',
+                            600: '#94282f',
+                            700: '#7b1e24',
+                            800: '#61161b',
+                            900: '#4a0f13',
+                        },
+                        gold: {
+                            100: '#fbf3de',
+                            200: '#f4e3b5',
+                            400: '#d7b56b',
+                            500: '#c8a252',
+                            600: '#a88338',
+                        },
+                        cream: {
+                            50: '#fffdf9',
+                            100: '#fdf8f2',
+                            200: '#f3e8d9',
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #fdf8f2;
+            color: #2c221e;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .tet-pattern {
+            background-color: #7b1e24;
+            background-image: radial-gradient(rgba(200, 162, 82, 0.18) 1.5px, transparent 1.5px), radial-gradient(rgba(200, 162, 82, 0.1) 1.5px, #7b1e24 1.5px);
+            background-size: 28px 28px;
+            background-position: 0 0, 14px 14px;
+        }
+        .gold-border {
+            border: 1px solid rgba(200, 162, 82, 0.45);
+        }
+        .gold-gradient {
+            background: linear-gradient(135deg, #d7b56b 0%, #b88f3b 100%);
+        }
+        .ticket-cutout {
+            position: relative;
+        }
+        .ticket-cutout::before, .ticket-cutout::after {
+            content: '';
+            position: absolute;
+            width: 22px;
+            height: 22px;
+            background-color: #fffdf9;
+            border-radius: 9999px;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 10;
+        }
+        .ticket-cutout::before { left: -31px; }
+        .ticket-cutout::after { right: -31px; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col pb-20 sm:pb-10">
+
+    <!-- Top Notice Banner -->
+    <div class="bg-burgundy-900 text-gold-200 text-xs py-2 px-4 text-center border-b border-gold-500/35">
+        <i class="fa-solid fa-sparkles text-gold-400 mr-1.5"></i>
+        <span>Lịch mở cửa Tết: <strong>20 – 29 Tết</strong> • <strong>08:00 – 21:00</strong> hàng ngày</span>
+    </div>
+
+    <!-- Header -->
+    <header class="tet-pattern text-cream-50 pt-6 pb-8 px-4 rounded-b-3xl shadow-lg relative overflow-hidden border-b-4 border-gold-500">
+        <div class="absolute -top-4 -right-4 text-gold-400/20 text-7xl pointer-events-none select-none">
+            <i class="fa-solid fa-fan"></i>
+        </div>
+        <div class="absolute bottom-2 left-3 text-gold-400/15 text-5xl pointer-events-none select-none">
+            <i class="fa-solid fa-spa"></i>
+        </div>
+
+        <div class="max-w-2xl mx-auto relative z-10">
+            <div class="flex items-center justify-between gap-3">
+                <div>
+                    <span class="inline-block px-2.5 py-0.5 rounded-full bg-gold-500/20 border border-gold-400/50 text-gold-200 text-[11px] font-semibold tracking-wider uppercase mb-1.5">
+                        Nail & Mi • Đón Xuân
+                    </span>
+                    <h1 class="font-serif text-2xl sm:text-3xl font-bold text-white tracking-wide">
+                        Bính Boong Beauty
+                    </h1>
+                    <p class="text-xs sm:text-sm text-burgundy-100 mt-1">
+                        Tô điểm bàn tay xinh – Đón trọn lộc đầu xuân
+                    </p>
+                </div>
+
+                <!-- TikTok Link Button -->
+                <a href="https://www.tiktok.com/@tiem_nha_boong9695" target="_blank" rel="noopener noreferrer"
+                   class="flex items-center justify-center gap-1.5 bg-black/55 hover:bg-black/75 text-white border border-gold-400/50 px-3 py-2 rounded-xl text-xs font-medium transition shadow-sm shrink-0">
+                    <i class="fa-brands fa-tiktok text-gold-400 text-sm"></i>
+                    <span>@tiem_nha_boong9695</span>
+                </a>
+            </div>
+
+            <!-- Main Navigation Tabs -->
+            <div class="mt-6 bg-burgundy-900/80 p-1.5 rounded-2xl flex gap-1.5 border border-gold-500/30">
+                <button id="tabBtnBooking" onclick="switchTab('booking')"
+                        class="flex-1 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 bg-gold-500 text-burgundy-900 shadow">
+                    <i class="fa-regular fa-calendar-check"></i>
+                    <span>Đặt Lịch Ngay</span>
+                </button>
+                <button id="tabBtnAdmin" onclick="switchTab('admin')"
+                        class="flex-1 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 text-cream-100 hover:bg-burgundy-800">
+                    <i class="fa-solid fa-crown text-gold-400"></i>
+                    <span>Quản Lý (Chủ Tiệm)</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="max-w-2xl w-full mx-auto px-4 mt-6 flex-1">
+
+        <!-- Loading Indicator -->
+        <div id="loadingIndicator" class="text-center py-6 hidden">
+            <div class="inline-block animate-spin rounded-full h-7 w-7 border-4 border-burgundy-700 border-t-gold-500"></div>
+            <p class="text-xs text-burgundy-800 mt-2 font-medium">Đang đồng bộ lịch hẹn...</p>
+        </div>
+
+        <!-- ==================== VIEW 1: CUSTOMER BOOKING ==================== -->
+        <div id="viewBooking" class="space-y-5">
+
+            <!-- Step 1: Select Services -->
+            <section class="bg-cream-50 rounded-2xl p-4 sm:p-5 shadow-sm gold-border">
+                <div class="flex items-center justify-between mb-3">
+                    <div class="flex items-center gap-2.5">
+                        <span class="w-7 h-7 rounded-full bg-burgundy-700 text-gold-200 font-bold text-xs flex items-center justify-center shadow-sm">1</span>
+                        <h2 class="font-serif text-lg font-bold text-burgundy-900">Chọn Dịch Vụ Làm Đẹp</h2>
+                    </div>
+                    <span class="text-[11px] text-burgundy-700 bg-burgundy-50 px-2.5 py-1 rounded-full font-medium">Chọn nhiều được</span>
+                </div>
+
+                <div id="serviceListContainer" class="grid grid-cols-1 gap-2.5">
+                    <!-- Rendered dynamically -->
+                </div>
+            </section>
+
+            <!-- Step 2: Select Date & Time -->
+            <section class="bg-cream-50 rounded-2xl p-4 sm:p-5 shadow-sm gold-border">
+                <div class="flex items-center gap-2.5 mb-3">
+                    <span class="w-7 h-7 rounded-full bg-burgundy-700 text-gold-200 font-bold text-xs flex items-center justify-center shadow-sm">2</span>
+                    <h2 class="font-serif text-lg font-bold text-burgundy-900">Chọn Ngày & Khung Giờ</h2>
+                </div>
+
+                <!-- Date Strip (20 - 29 Tet) -->
+                <label class="block text-xs font-semibold text-burgundy-800 uppercase tracking-wider mb-2">Ngày Tết (20 – 29 Tết)</label>
+                <div id="dateStripContainer" class="flex gap-2 overflow-x-auto no-scrollbar pb-2">
+                    <!-- Rendered dynamically -->
+                </div>
+
+                <!-- Time Slots Grid -->
+                <div class="mt-4">
+                    <div class="flex items-center justify-between mb-2">
+                        <label class="text-xs font-semibold text-burgundy-800 uppercase tracking-wider">Khung giờ phục vụ</label>
+                        <div class="flex items-center gap-3 text-[11px]">
+                            <span class="flex items-center gap-1 text-emerald-700"><span class="w-2 h-2 rounded-full bg-emerald-500"></span> Còn trống</span>
+                            <span class="flex items-center gap-1 text-gray-400"><span class="w-2 h-2 rounded-full bg-gray-300"></span> Đã có khách</span>
+                        </div>
+                    </div>
+                    <div id="timeSlotsContainer" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                        <!-- Rendered dynamically -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Step 3: Customer Information -->
+            <section class="bg-cream-50 rounded-2xl p-4 sm:p-5 shadow-sm gold-border">
+                <div class="flex items-center gap-2.5 mb-4">
+                    <span class="w-7 h-7 rounded-full bg-burgundy-700 text-gold-200 font-bold text-xs flex items-center justify-center shadow-sm">3</span>
+                    <h2 class="font-serif text-lg font-bold text-burgundy-900">Thông Tin Khách Hàng</h2>
+                </div>
+
+                <div class="space-y-3.5">
+                    <div>
+                        <label class="block text-xs font-semibold text-burgundy-900 mb-1">Tên khách hàng <span class="text-red-600">*</span></label>
+                        <input type="text" id="custName" placeholder="VD: Chị Lan Anh"
+                               class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-burgundy-200 focus:border-burgundy-700 focus:ring-2 focus:ring-burgundy-700/15 outline-none text-sm transition">
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold text-burgundy-900 mb-1">Số điện thoại / Zalo <span class="text-red-600">*</span></label>
+                        <input type="tel" id="custPhone" placeholder="VD: 0912 345 678"
+                               class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-burgundy-200 focus:border-burgundy-700 focus:ring-2 focus:ring-burgundy-700/15 outline-none text-sm transition">
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold text-burgundy-900 mb-1">Ghi chú mẫu muốn làm</label>
+                        <textarea id="custNote" rows="2" placeholder="VD: Sơn đỏ mắt mèo, vẽ hoa mai vàng, đính đá nhẹ..."
+                                  class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-burgundy-200 focus:border-burgundy-700 focus:ring-2 focus:ring-burgundy-700/15 outline-none text-sm transition"></textarea>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Summary Bar & Submit -->
+            <div class="bg-burgundy-900 text-cream-50 rounded-2xl p-4 sm:p-5 shadow-xl border border-gold-500/45">
+                <div class="flex items-center justify-between text-xs text-burgundy-100 pb-3 border-b border-burgundy-800">
+                    <div>
+                        <span>Đã chọn: <strong id="summaryServiceCount" class="text-gold-400">0 dịch vụ</strong></span>
+                    </div>
+                    <div class="text-right">
+                        <span class="block text-[11px] text-burgundy-200">Tạm tính (Cọc 50.000đ)</span>
+                        <span id="summaryTotalPrice" class="text-lg font-bold text-gold-400">0đ</span>
+                    </div>
+                </div>
+
+                <div class="mt-3 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div class="text-xs text-cream-100">
+                        <i class="fa-regular fa-clock text-gold-400 mr-1"></i>
+                        Lịch hẹn: <strong id="summaryDateTime" class="text-gold-200">Chưa chọn giờ</strong>
+                    </div>
+                    <button id="btnSubmitBooking" onclick="submitBooking()"
+                            class="w-full sm:w-auto gold-gradient hover:opacity-95 active:scale-[0.99] text-burgundy-900 font-bold py-3 px-6 rounded-xl text-sm shadow-md transition flex items-center justify-center gap-2">
+                        <span>Xác Nhận Đặt Lịch & Lấy QR Cọc</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- ==================== VIEW 2: ADMIN PANEL ==================== -->
+        <div id="viewAdmin" class="hidden space-y-5">
+
+            <!-- PIN Lock Screen -->
+            <div id="adminLockScreen" class="bg-cream-50 rounded-2xl p-6 sm:p-8 shadow-md gold-border text-center max-w-md mx-auto my-4">
+                <div class="w-14 h-14 rounded-full bg-burgundy-100 text-burgundy-700 flex items-center justify-center mx-auto mb-3 text-xl">
+                    <i class="fa-solid fa-lock"></i>
+                </div>
+                <h2 class="font-serif text-xl font-bold text-burgundy-900">Khu Vực Chủ Tiệm</h2>
+                <p class="text-xs text-gray-600 mt-1">Nhập mã PIN để quản lý lịch đặt & khóa khung giờ</p>
+
+                <div class="mt-5 max-w-[220px] mx-auto">
+                    <input type="password" id="adminPinInput" maxlength="6" inputmode="numeric" placeholder="••••"
+                           onkeyup="if(event.key==='Enter') unlockAdmin()"
+                           class="w-full text-center tracking-[0.5em] text-xl font-bold py-2.5 px-4 rounded-xl bg-white border border-burgundy-300 focus:border-burgundy-700 outline-none">
+                    <p class="text-[11px] text-burgundy-700 mt-2 bg-burgundy-50 py-1 px-2 rounded-lg">
+                        <i class="fa-solid fa-circle-info mr-1"></i>Mã PIN mặc định: <strong>1234</strong>
+                    </p>
+                </div>
+
+                <button onclick="unlockAdmin()"
+                        class="mt-5 w-full max-w-[220px] bg-burgundy-700 hover:bg-burgundy-800 text-white font-semibold py-2.5 px-5 rounded-xl text-sm transition shadow">
+                    Mở Khóa Quản Lý
+                </button>
+            </div>
+
+            <!-- Unlocked Admin Dashboard -->
+            <div id="adminDashboard" class="hidden space-y-5">
+                <!-- Stats -->
+                <div class="grid grid-cols-3 gap-2.5">
+                    <div class="bg-cream-50 p-3 rounded-2xl gold-border text-center">
+                        <span class="text-[11px] text-amber-700 block font-medium">Chờ cọc</span>
+                        <strong id="statPending" class="text-xl font-bold text-amber-600">0</strong>
+                    </div>
+                    <div class="bg-cream-50 p-3 rounded-2xl gold-border text-center">
+                        <span class="text-[11px] text-emerald-700 block font-medium">Đã nhận cọc</span>
+                        <strong id="statConfirmed" class="text-xl font-bold text-emerald-600">0</strong>
+                    </div>
+                    <div class="bg-cream-50 p-3 rounded-2xl gold-border text-center">
+                        <span class="text-[11px] text-rose-700 block font-medium">Không đến</span>
+                        <strong id="statNoShow" class="text-xl font-bold text-rose-600">0</strong>
+                    </div>
+                </div>
+
+                <!-- Admin Sub-tabs -->
+                <div class="flex gap-2 border-b border-burgundy-200 pb-2 overflow-x-auto no-scrollbar">
+                    <button onclick="switchAdminSubTab('appointments')" id="subTabAppointments"
+                            class="px-3.5 py-2 rounded-xl text-xs font-bold bg-burgundy-700 text-white whitespace-nowrap transition">
+                        <i class="fa-solid fa-list-check mr-1.5"></i>Danh Sách Lịch Hẹn
+                    </button>
+                    <button onclick="switchAdminSubTab('slots')" id="subTabSlots"
+                            class="px-3.5 py-2 rounded-xl text-xs font-bold bg-cream-50 text-burgundy-800 border border-burgundy-200 whitespace-nowrap transition">
+                        <i class="fa-solid fa-clock-rotate-left mr-1.5"></i>Khóa/Mở Khung Giờ
+                    </button>
+                    <button onclick="lockAdmin()"
+                            class="ml-auto px-3 py-2 rounded-xl text-xs font-semibold text-gray-500 hover:text-burgundy-700 whitespace-nowrap">
+                        <i class="fa-solid fa-right-from-bracket"></i> Khóa
+                    </button>
+                </div>
+
+                <!-- SUBTAB 1: APPOINTMENTS -->
+                <div id="adminPanelAppointments" class="space-y-4">
+                    <div class="bg-cream-50 p-3.5 rounded-2xl gold-border flex flex-col sm:flex-row gap-2.5">
+                        <select id="filterDate" onchange="renderAdminBookings()"
+                                class="flex-1 px-3 py-2 rounded-xl bg-white border border-burgundy-200 text-xs font-medium outline-none">
+                            <option value="ALL">Tất cả các ngày Tết</option>
+                        </select>
+                        <select id="filterStatus" onchange="renderAdminBookings()"
+                                class="flex-1 px-3 py-2 rounded-xl bg-white border border-burgundy-200 text-xs font-medium outline-none">
+                            <option value="ALL">Tất cả trạng thái</option>
+                            <option value="pending">Chờ cọc</option>
+                            <option value="confirmed">Đã nhận cọc</option>
+                            <option value="no_show">Không đến (No-show)</option>
+                        </select>
+                    </div>
+
+                    <div id="adminBookingsList" class="space-y-3">
+                        <!-- Rendered dynamically -->
+                    </div>
+                </div>
+
+                <!-- SUBTAB 2: MANUAL SLOT LOCK/UNLOCK -->
+                <div id="adminPanelSlots" class="hidden bg-cream-50 p-4 sm:p-5 rounded-2xl gold-border space-y-4">
+                    <div>
+                        <h3 class="font-serif text-base font-bold text-burgundy-900">Khóa / Mở Khung Giờ Thủ Công</h3>
+                        <p class="text-xs text-gray-600 mt-0.5">Bấm vào khung giờ để khóa nhanh khi tiệm đông khách trực tiếp hoặc mở lại nhận khách online.</p>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold text-burgundy-800 mb-1.5">Chọn ngày cần điều chỉnh:</label>
+                        <select id="adminSlotDateSelect" onchange="renderAdminSlotGrid()"
+                                class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-burgundy-200 text-sm font-medium outline-none">
+                        </select>
+                    </div>
+
+                    <div id="adminSlotGrid" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5">
+                        <!-- Rendered dynamically -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- ==================== ELECTRONIC TICKET & VIETQR MODAL ==================== -->
+    <div id="ticketModal" class="fixed inset-0 bg-black/75 backdrop-blur-xs z-50 hidden items-center justify-center p-4 overflow-y-auto">
+        <div class="bg-cream-50 w-full max-w-md rounded-3xl overflow-hidden shadow-2xl border-2 border-gold-400 my-auto">
+            <!-- Header -->
+            <div class="tet-pattern p-4 text-center text-white relative">
+                <div class="w-11 h-11 rounded-full bg-gold-500 text-burgundy-900 flex items-center justify-center mx-auto mb-1.5 text-lg shadow-md">
+                    <i class="fa-solid fa-check"></i>
+                </div>
+                <span class="text-[10px] uppercase tracking-widest text-gold-300 font-semibold">Giữ Lịch Thành Công</span>
+                <h3 class="font-serif text-xl font-bold mt-0.5">Phiếu Hẹn Điện Tử</h3>
+                <p class="text-xs text-burgundy-100">Bính Boong Beauty • Nail & Mi Tết</p>
+            </div>
+
+            <!-- Body -->
+            <div class="p-4 sm:p-5 space-y-3 text-sm">
+                <div class="grid grid-cols-2 gap-2.5 text-xs bg-white p-3 rounded-xl border border-burgundy-100">
+                    <div>
+                        <span class="text-gray-500 block">Khách hàng</span>
+                        <strong id="ticketName" class="text-burgundy-900">---</strong>
+                    </div>
+                    <div>
+                        <span class="text-gray-500 block">Số điện thoại</span>
+                        <strong id="ticketPhone" class="text-burgundy-900">---</strong>
+                    </div>
+                    <div>
+                        <span class="text-gray-500 block">Ngày hẹn</span>
+                        <strong id="ticketDate" class="text-burgundy-800">---</strong>
+                    </div>
+                    <div>
+                        <span class="text-gray-500 block">Khung giờ</span>
+                        <strong id="ticketTime" class="text-burgundy-800">---</strong>
+                    </div>
+                    <div class="col-span-2 pt-1.5 border-t border-burgundy-50">
+                        <span class="text-gray-500 block mb-1">Dịch vụ đã chọn:</span>
+                        <ul id="ticketServices" class="space-y-0.5 text-xs font-medium text-burgundy-900"></ul>
+                        <div class="flex justify-between items-center mt-2 pt-1.5 border-t border-dashed border-burgundy-200">
+                            <span class="font-semibold text-gray-600">Tổng tạm tính:</span>
+                            <strong id="ticketTotal" class="text-base text-burgundy-700">0đ</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- VietQR Deposit Box -->
+                <div class="bg-amber-50/70 border-2 border-dashed border-gold-500 rounded-2xl p-3.5 text-center ticket-cutout">
+                    <h4 class="text-xs font-bold text-burgundy-900 uppercase tracking-wide mb-1">
+                        <i class="fa-solid fa-qrcode text-burgundy-700 mr-1"></i> Đặt Cọc Giữ Lịch: 50.000đ
+                    </h4>
+                    <p class="text-[11px] text-gray-600 mb-2">
+                        Quét mã <strong>Vietcombank</strong> (trừ thẳng vào hóa đơn khi làm xong)
+                    </p>
+                    <img id="vietqrImage" src="" alt="Mã QR Vietcombank Bính Boong Beauty"
+                         class="w-48 h-auto mx-auto rounded-xl border border-gold-400/50 bg-white p-1.5 shadow-sm"
+                         onerror="this.src='https://placehold.co/220x220/fdf8f2/7b1e24?text=VietQR+VCB'">
+
+                    <div class="mt-2.5 inline-flex items-center gap-2 bg-white px-3 py-1.5 rounded-lg border border-gold-400 text-xs">
+                        <span>Nội dung CK: <strong id="ticketMemo" class="text-burgundy-700 font-mono">BB 0000 25T 1000</strong></span>
+                        <button type="button" onclick="copyDepositMemo()"
+                                class="px-2 py-0.5 rounded bg-gold-500 hover:bg-gold-600 text-white text-[11px] font-semibold transition">
+                            Copy
+                        </button>
+                    </div>
+                    <p class="text-[11px] text-gray-600 mt-1.5">
+                        STK: <strong>0731000855572</strong> • <strong>Vietcombank</strong> (NGUYEN VAN LONG)
+                    </p>
+                </div>
+
+                <!-- Add to Phone Calendar Buttons -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                    <button type="button" onclick="addToGoogleCalendar()"
+                            class="py-2.5 px-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold flex items-center justify-center gap-1.5 transition shadow-sm">
+                        <i class="fa-brands fa-google"></i>
+                        <span>Lưu lịch Android / Google</span>
+                    </button>
+                    <button type="button" onclick="downloadICS()"
+                            class="py-2.5 px-3 rounded-xl bg-zinc-900 hover:bg-black text-white text-xs font-semibold flex items-center justify-center gap-1.5 transition shadow-sm">
+                        <i class="fa-brands fa-apple text-sm"></i>
+                        <span>Lưu lịch iPhone (.ics)</span>
+                    </button>
+                </div>
+
+                <!-- Important Policy Notice -->
+                <div class="bg-red-50 border border-red-200 rounded-xl p-2.5 text-[11px] text-red-900 leading-relaxed">
+                    <i class="fa-solid fa-circle-exclamation text-red-600 mr-1"></i>
+                    <strong>Lưu ý:</strong> Tiệm giữ lịch tối đa <strong>15 phút</strong>. Lịch được xác nhận chính thức sau khi tiệm nhận cọc trong vòng <strong>30 phút</strong>.
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <div class="px-5 pb-4">
+                <button onclick="closeTicketModal()"
+                        class="w-full py-2.5 px-4 rounded-xl bg-burgundy-700 hover:bg-burgundy-800 text-white font-semibold text-xs transition shadow">
+                    Đã Hiểu & Đóng Phiếu Hẹn
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Custom Toast Message -->
+    <div id="toastBox" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden max-w-sm w-[90%]">
+        <div id="toastContent" class="px-4 py-3 rounded-2xl shadow-xl text-xs sm:text-sm font-medium flex items-center gap-2.5 border"></div>
+    </div>
+
+    <!-- Custom Confirm Modal -->
+    <div id="confirmModal" class="fixed inset-0 bg-black/60 z-50 hidden items-center justify-center p-4">
+        <div class="bg-cream-50 max-w-xs w-full rounded-2xl p-5 shadow-xl gold-border text-center">
+            <div class="w-10 h-10 rounded-full bg-red-100 text-red-600 flex items-center justify-center mx-auto mb-3">
+                <i class="fa-solid fa-triangle-exclamation"></i>
+            </div>
+            <h4 class="font-serif font-bold text-burgundy-900 text-base">Xác nhận thao tác</h4>
+            <p id="confirmMessage" class="text-xs text-gray-600 mt-1.5"></p>
+            <div class="mt-4 flex gap-2">
+                <button id="confirmCancelBtn" class="flex-1 py-2 rounded-xl bg-gray-200 text-gray-700 text-xs font-semibold">Hủy</button>
+                <button id="confirmOkBtn" class="flex-1 py-2 rounded-xl bg-red-600 text-white text-xs font-semibold">Đồng ý</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Firebase & App Logic -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, doc, addDoc, setDoc, updateDoc, deleteDoc, getDocs, onSnapshot, collection } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // ==================== CONFIGURATION ====================
+        const BANK_ID = "VCB";
+        const ACCOUNT_NO = "0731000855572";
+        const ACCOUNT_NAME = "NGUYEN VAN LONG";
+        const DEPOSIT_AMOUNT = 50000;
+        const ADMIN_PIN = "1234";
+
+        const TIME_SLOTS = ["08:30", "10:00", "11:30", "13:30", "15:00", "16:30", "18:00", "19:30"];
+
+        const SERVICES = [
+            { id: "gel", name: "Sơn gel tay/chân cao cấp", price: 120000 },
+            { id: "upmong", name: "Úp móng + Sơn gel", price: 220000 },
+            { id: "dinhda", name: "Vẽ họa tiết Tết / Đính đá", price: 100000 },
+            { id: "mi", name: "Nối mi thiết kế tự nhiên", price: 250000 },
+            { id: "thao", name: "Tháo gel / Dưỡng phục hồi móng", price: 50000 }
+        ];
+
+        // 20 - 29 Tết (Đinh Mùi 2027)
+        const TET_DATES = [
+            { code: "20T", lunar: "20 Tết", solar: "27/01", dayName: "Thứ 4", isoDate: "20270127" },
+            { code: "21T", lunar: "21 Tết", solar: "28/01", dayName: "Thứ 5", isoDate: "20270128" },
+            { code: "22T", lunar: "22 Tết", solar: "29/01", dayName: "Thứ 6", isoDate: "20270129" },
+            { code: "23T", lunar: "23 Tết", solar: "30/01", dayName: "Ông Táo", isoDate: "20270130" },
+            { code: "24T", lunar: "24 Tết", solar: "31/01", dayName: "Chủ Nhật", isoDate: "20270131" },
+            { code: "25T", lunar: "25 Tết", solar: "01/02", dayName: "Thứ 2", isoDate: "20270201" },
+            { code: "26T", lunar: "26 Tết", solar: "02/02", dayName: "Thứ 3", isoDate: "20270202" },
+            { code: "27T", lunar: "27 Tết", solar: "03/02", dayName: "Thứ 4", isoDate: "20270203" },
+            { code: "28T", lunar: "28 Tết", solar: "04/02", dayName: "Thứ 5", isoDate: "20270204" },
+            { code: "29T", lunar: "29 Tết", solar: "05/02", dayName: "Tất Niên", isoDate: "20270205" }
+        ];
+
+        // ==================== APP STATE ====================
+        let db = null;
+        let auth = null;
+        let currentUser = null;
+        let useCloudStorage = false;
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'binh-boong-beauty-tet';
+
+        let bookings = [];
+        let blockedSlots = {}; // Map: { "25T_10:00": true }
+
+        let selectedServiceIds = new Set(["gel"]);
+        let selectedDateCode = "25T";
+        let selectedTimeSlot = null;
+        let isAdminUnlocked = false;
+        let lastCreatedTicket = null;
+
+        // ==================== FIREBASE INIT ====================
+        async function initAppStorage() {
+            const loader = document.getElementById('loadingIndicator');
+            loader.classList.remove('hidden');
+
+            try {
+                if (typeof __firebase_config !== 'undefined' && __firebase_config) {
+                    const firebaseConfig = JSON.parse(__firebase_config);
+                    const app = initializeApp(firebaseConfig);
+                    db = getFirestore(app);
+                    auth = getAuth(app);
+
+                    if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                        await signInWithCustomToken(auth, __initial_auth_token);
+                    } else {
+                        await signInAnonymously(auth);
+                    }
+
+                    currentUser = auth.currentUser;
+                    if (currentUser) {
+                        useCloudStorage = true;
+                        setupRealtimeListeners();
+                    }
+                }
+            } catch (err) {
+                console.warn("Sử dụng dữ liệu tạm thời trên phiên làm việc:", err);
+                useCloudStorage = false;
+            }
+
+            if (!useCloudStorage) {
+                bookings = [];
+                blockedSlots = {};
+                refreshAllUI();
+            }
+
+            loader.classList.add('hidden');
+        }
+
+        function setupRealtimeListeners() {
+            if (!currentUser || !db) return;
+
+            const bookingsCol = collection(db, 'artifacts', appId, 'public', 'data', 'bookings');
+            const blockedCol = collection(db, 'artifacts', appId, 'public', 'data', 'blockedSlots');
+
+            onSnapshot(bookingsCol, (snapshot) => {
+                bookings = snapshot.docs.map(d => ({ id: d.id, ...d.data() }));
+                bookings.sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0));
+                refreshAllUI();
+            }, (error) => {
+                console.error("Lỗi đồng bộ lịch hẹn:", error);
+            });
+
+            onSnapshot(blockedCol, (snapshot) => {
+                const map = {};
+                snapshot.docs.forEach(d => {
+                    if (d.data().blocked) {
+                        map[d.id] = true;
+                    }
+                });
+                blockedSlots = map;
+                refreshAllUI();
+            }, (error) => {
+                console.error("Lỗi đồng bộ khung giờ khóa:", error);
+            });
+        }
+
+        // ==================== HELPERS ====================
+        function formatCurrency(num) {
+            return Number(num || 0).toLocaleString('vi-VN') + 'đ';
+        }
+
+        function getDateObj(code) {
+            return TET_DATES.find(d => d.code === code) || TET_DATES[0];
+        }
+
+        function buildDepositMemo(phone, dateCode, timeSlot) {
+            const last4 = String(phone || "").replace(/\D/g, "").slice(-4) || "0000";
+            const cleanTime = String(timeSlot || "").replace(":", "");
+            return `BB ${last4} ${dateCode} ${cleanTime}`;
+        }
+
+        function isSlotOccupied(dateCode, timeSlot) {
+            if (blockedSlots[`${dateCode}_${timeSlot}`]) return true;
+            return bookings.some(b =>
+                b.dateCode === dateCode &&
+                b.timeSlot === timeSlot
+            );
+        }
+
+        function showToast(message, type = 'success') {
+            const box = document.getElementById('toastBox');
+            const content = document.getElementById('toastContent');
+            box.classList.remove('hidden');
+
+            if (type === 'error') {
+                content.className = "px-4 py-3 rounded-2xl shadow-xl text-xs sm:text-sm font-medium flex items-center gap-2.5 border bg-red-900 text-white border-red-700";
+                content.innerHTML = `<i class="fa-solid fa-circle-exclamation text-amber-300 text-base"></i><span>${message}</span>`;
+            } else {
+                content.className = "px-4 py-3 rounded-2xl shadow-xl text-xs sm:text-sm font-medium flex items-center gap-2.5 border bg-burgundy-900 text-cream-50 border-gold-400";
+                content.innerHTML = `<i class="fa-solid fa-circle-check text-gold-400 text-base"></i><span>${message}</span>`;
+            }
+
+            clearTimeout(window._toastTimer);
+            window._toastTimer = setTimeout(() => box.classList.add('hidden'), 3200);
+        }
+
+        function showConfirmDialog(message) {
+            return new Promise((resolve) => {
+                const modal = document.getElementById('confirmModal');
+                document.getElementById('confirmMessage').textContent = message;
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+
+                const cleanup = (res) => {
+                    modal.classList.add('hidden');
+                    modal.classList.remove('flex');
+                    resolve(res);
+                };
+                document.getElementById('confirmOkBtn').onclick = () => cleanup(true);
+                document.getElementById('confirmCancelBtn').onclick = () => cleanup(false);
+            });
+        }
+
+        // ==================== CUSTOMER UI ====================
+        function renderServiceList() {
+            const container = document.getElementById('serviceListContainer');
+            container.innerHTML = SERVICES.map(srv => {
+                const isSelected = selectedServiceIds.has(srv.id);
+                return `
+                    <div onclick="toggleService('${srv.id}')"
+                         class="cursor-pointer p-3.5 rounded-xl border transition-all flex items-center justify-between gap-3 ${
+                             isSelected
+                             ? 'bg-burgundy-50 border-burgundy-700 shadow-xs'
+                             : 'bg-white border-burgundy-100 hover:border-burgundy-300'
+                         }">
+                        <div class="flex items-center gap-3">
+                            <div class="w-5 h-5 rounded-md flex items-center justify-center shrink-0 transition ${
+                                isSelected ? 'bg-burgundy-700 text-gold-300' : 'border-2 border-burgundy-200 bg-white'
+                            }">
+                                ${isSelected ? '<i class="fa-solid fa-check text-xs"></i>' : ''}
+                            </div>
+                            <span class="text-sm font-semibold text-burgundy-900">${srv.name}</span>
+                        </div>
+                        <span class="font-bold text-sm text-burgundy-700 shrink-0">${formatCurrency(srv.price)}</span>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function renderDateStrip() {
+            const container = document.getElementById('dateStripContainer');
+            container.innerHTML = TET_DATES.map(d => {
+                const isSelected = selectedDateCode === d.code;
+                return `
+                    <button type="button" onclick="selectDate('${d.code}')"
+                            class="shrink-0 w-20 py-2.5 px-2 rounded-xl border text-center transition-all ${
+                                isSelected
+                                ? 'bg-burgundy-700 text-white border-gold-400 shadow-md'
+                                : 'bg-white text-burgundy-900 border-burgundy-100 hover:border-burgundy-300'
+                            }">
+                        <span class="block text-[10px] uppercase font-medium ${isSelected ? 'text-gold-300' : 'text-gray-400'}">${d.dayName}</span>
+                        <strong class="block text-sm font-bold my-0.5 ${isSelected ? 'text-white' : 'text-burgundy-800'}">${d.lunar}</strong>
+                        <span class="block text-[11px] ${isSelected ? 'text-burgundy-100' : 'text-gray-500'}">${d.solar}</span>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function renderTimeSlots() {
+            const container = document.getElementById('timeSlotsContainer');
+            container.innerHTML = TIME_SLOTS.map(slot => {
+                const occupied = isSlotOccupied(selectedDateCode, slot);
+                const isSelected = selectedTimeSlot === slot && !occupied;
+
+                if (occupied) {
+                    return `
+                        <div class="py-2.5 px-2 rounded-xl bg-gray-100 border border-gray-200 text-center opacity-70 cursor-not-allowed select-none">
+                            <span class="block text-sm font-bold text-gray-400 line-through">${slot}</span>
+                            <span class="block text-[10px] font-semibold text-gray-400 mt-0.5">Đã có khách</span>
+                        </div>
+                    `;
+                }
+
+                return `
+                    <button type="button" onclick="selectTimeSlot('${slot}')"
+                            class="py-2.5 px-2 rounded-xl border text-center transition-all ${
+                                isSelected
+                                ? 'bg-burgundy-700 text-white border-gold-400 shadow-md'
+                                : 'bg-white text-burgundy-900 border-burgundy-200 hover:border-burgundy-600'
+                            }">
+                        <span class="block text-sm font-bold ${isSelected ? 'text-gold-300' : 'text-burgundy-900'}">${slot}</span>
+                        <span class="block text-[10px] font-semibold mt-0.5 ${isSelected ? 'text-cream-100' : 'text-emerald-600'}">
+                            ${isSelected ? 'Đang chọn' : 'Còn trống'}
+                        </span>
+                    </button>
+                `;
+            }).join('');
+        }
+
+        function updateBookingSummary() {
+            const chosenServices = SERVICES.filter(s => selectedServiceIds.has(s.id));
+            const totalPrice = chosenServices.reduce((sum, s) => sum + s.price, 0);
+
+            document.getElementById('summaryServiceCount').textContent = `${chosenServices.length} dịch vụ`;
+            document.getElementById('summaryTotalPrice').textContent = formatCurrency(totalPrice);
+
+            const d = getDateObj(selectedDateCode);
+            if (selectedTimeSlot && !isSlotOccupied(selectedDateCode, selectedTimeSlot)) {
+                document.getElementById('summaryDateTime').textContent = `${selectedTimeSlot} • ${d.lunar} (${d.solar})`;
+            } else {
+                selectedTimeSlot = null;
+                document.getElementById('summaryDateTime').textContent = `${d.lunar} (${d.solar}) - Chưa chọn giờ`;
+            }
+        }
+
+        // ==================== CUSTOMER ACTIONS ====================
+        window.toggleService = function(id) {
+            if (selectedServiceIds.has(id)) selectedServiceIds.delete(id);
+            else selectedServiceIds.add(id);
+            renderServiceList();
+            updateBookingSummary();
+        };
+
+        window.selectDate = function(code) {
+            selectedDateCode = code;
+            if (selectedTimeSlot && isSlotOccupied(selectedDateCode, selectedTimeSlot)) {
+                selectedTimeSlot = null;
+            }
+            renderDateStrip();
+            renderTimeSlots();
+            updateBookingSummary();
+        };
+
+        window.selectTimeSlot = function(slot) {
+            if (isSlotOccupied(selectedDateCode, slot)) return;
+            selectedTimeSlot = slot;
+            renderTimeSlots();
+            updateBookingSummary();
+        };
+
+        window.submitBooking = async function() {
+            const name = document.getElementById('custName').value.trim();
+            const phone = document.getElementById('custPhone').value.trim();
+            const note = document.getElementById('custNote').value.trim();
+            const chosenServices = SERVICES.filter(s => selectedServiceIds.has(s.id));
+
+            if (chosenServices.length === 0) return showToast("Vui lòng chọn ít nhất 1 dịch vụ!", "error");
+            if (!selectedTimeSlot) return showToast("Vui lòng chọn khung giờ còn trống!", "error");
+            if (!name) return showToast("Vui lòng nhập tên của bạn!", "error");
+            if (!phone || phone.length < 8) return showToast("Vui lòng nhập số điện thoại/Zalo hợp lệ!", "error");
+
+            const btn = document.getElementById('btnSubmitBooking');
+            btn.disabled = true;
+            btn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i> <span>Đang kiểm tra & giữ lịch...</span>`;
+
+            try {
+                // Double-check Firebase to prevent double-booking race conditions
+                if (useCloudStorage && currentUser && db) {
+                    const bookingsCol = collection(db, 'artifacts', appId, 'public', 'data', 'bookings');
+                    const snap = await getDocs(bookingsCol);
+                    const alreadyBooked = snap.docs.some(d => {
+                        const data = d.data();
+                        return data.dateCode === selectedDateCode && data.timeSlot === selectedTimeSlot;
+                    });
+                    const isBlocked = !!blockedSlots[`${selectedDateCode}_${selectedTimeSlot}`];
+
+                    if (alreadyBooked || isBlocked) {
+                        showToast("Khung giờ này vừa có khách đặt! Bạn vui lòng chọn giờ khác nhé.", "error");
+                        selectedTimeSlot = null;
+                        refreshAllUI();
+                        return;
+                    }
+                } else {
+                    if (isSlotOccupied(selectedDateCode, selectedTimeSlot)) {
+                        showToast("Khung giờ này đã kín! Vui lòng chọn giờ khác.", "error");
+                        selectedTimeSlot = null;
+                        refreshAllUI();
+                        return;
+                    }
+                }
+
+                const dateObj = getDateObj(selectedDateCode);
+                const memo = buildDepositMemo(phone, dateObj.code, selectedTimeSlot);
+                const totalPrice = chosenServices.reduce((sum, s) => sum + s.price, 0);
+
+                const newBooking = {
+                    name,
+                    phone,
+                    note,
+                    dateCode: dateObj.code,
+                    dateLunar: dateObj.lunar,
+                    dateSolar: dateObj.solar,
+                    isoDate: dateObj.isoDate,
+                    timeSlot: selectedTimeSlot,
+                    services: chosenServices.map(s => ({ id: s.id, name: s.name, price: s.price })),
+                    totalPrice,
+                    memo,
+                    status: "pending", // pending | confirmed | no_show
+                    createdAt: Date.now()
+                };
+
+                if (useCloudStorage && currentUser && db) {
+                    const bookingsCol = collection(db, 'artifacts', appId, 'public', 'data', 'bookings');
+                    const docRef = await addDoc(bookingsCol, newBooking);
+                    newBooking.id = docRef.id;
+                } else {
+                    newBooking.id = "local_" + Date.now();
+                    bookings.unshift(newBooking);
+                    refreshAllUI();
+                }
+
+                // Clear form & slot
+                document.getElementById('custNote').value = "";
+                selectedTimeSlot = null;
+                refreshAllUI();
+
+                openTicketModal(newBooking);
+            } catch (err) {
+                console.error(err);
+                showToast("Có lỗi xảy ra khi đặt lịch, vui lòng thử lại!", "error");
+            } finally {
+                btn.disabled = false;
+                btn.innerHTML = `<span>Xác Nhận Đặt Lịch & Lấy QR Cọc</span><i class="fa-solid fa-arrow-right"></i>`;
+            }
+        };
+
+        // ==================== ELECTRONIC TICKET, VIETQR & CALENDAR ====================
+        function openTicketModal(booking) {
+            lastCreatedTicket = booking;
+            document.getElementById('ticketName').textContent = booking.name;
+            document.getElementById('ticketPhone').textContent = booking.phone;
+            document.getElementById('ticketDate').textContent = `${booking.dateLunar} (${booking.dateSolar})`;
+            document.getElementById('ticketTime').textContent = booking.timeSlot;
+            document.getElementById('ticketTotal').textContent = formatCurrency(booking.totalPrice);
+            document.getElementById('ticketMemo').textContent = booking.memo;
+
+            const listEl = document.getElementById('ticketServices');
+            listEl.innerHTML = booking.services.map(s => `
+                <li class="flex justify-between gap-2">
+                    <span>• ${s.name}</span>
+                    <span class="text-burgundy-700 shrink-0">${formatCurrency(s.price)}</span>
+                </li>
+            `).join('');
+
+            const qrUrl = `https://img.vietqr.io/image/${BANK_ID}-${ACCOUNT_NO}-compact2.png?amount=${DEPOSIT_AMOUNT}&addInfo=${encodeURIComponent(booking.memo)}&accountName=${encodeURIComponent(ACCOUNT_NAME)}`;
+            document.getElementById('vietqrImage').src = qrUrl;
+
+            const modal = document.getElementById('ticketModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        window.closeTicketModal = function() {
+            const modal = document.getElementById('ticketModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        };
+
+        window.copyDepositMemo = function() {
+            if (!lastCreatedTicket) return;
+            const textarea = document.createElement('textarea');
+            textarea.value = lastCreatedTicket.memo;
+            document.body.appendChild(textarea);
+            textarea.select();
+            try {
+                document.execCommand('copy');
+                showToast(`Đã sao chép nội dung CK: ${lastCreatedTicket.memo}`);
+            } catch (e) {
+                showToast("Không thể sao chép tự động!", "error");
+            }
+            document.body.removeChild(textarea);
+        };
+
+        function getEventTimes(b) {
+            const [hh, mm] = b.timeSlot.split(':').map(Number);
+            const start = `${b.isoDate}T${String(hh).padStart(2, '0')}${String(mm).padStart(2, '0')}00`;
+            const endMin = hh * 60 + mm + 90;
+            const eh = Math.floor(endMin / 60);
+            const em = endMin % 60;
+            const end = `${b.isoDate}T${String(eh).padStart(2, '0')}${String(em).padStart(2, '0')}00`;
+            return { start, end };
+        }
+
+        window.addToGoogleCalendar = function() {
+            if (!lastCreatedTicket) return;
+            const { start, end } = getEventTimes(lastCreatedTicket);
+            const title = `Làm nail Tết - Bính Boong Beauty (${lastCreatedTicket.timeSlot})`;
+            const srvNames = lastCreatedTicket.services.map(s => s.name).join(', ');
+            const details = `Mã CK cọc: ${lastCreatedTicket.memo}. Dịch vụ: ${srvNames}. Lưu ý: Tiệm giữ lịch tối đa 15 phút.`;
+            const url = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(title)}&dates=${start}/${end}&details=${encodeURIComponent(details)}&location=${encodeURIComponent("Tiệm Nail Bính Boong Beauty")}`;
+            window.open(url, '_blank', 'noopener');
+        };
+
+        window.downloadICS = function() {
+            if (!lastCreatedTicket) return;
+            const { start, end } = getEventTimes(lastCreatedTicket);
+            const srvNames = lastCreatedTicket.services.map(s => s.name).join(', ');
+            const icsContent = [
+                "BEGIN:VCALENDAR",
+                "VERSION:2.0",
+                "PRODID:-//Binh Boong Beauty//Booking//VN",
+                "BEGIN:VEVENT",
+                "SUMMARY:Làm nail Tết - Bính Boong Beauty",
+                `DTSTART:${start}`,
+                `DTEND:${end}`,
+                "LOCATION:Tiệm Nail Bính Boong Beauty",
+                `DESCRIPTION:Mã CK cọc: ${lastCreatedTicket.memo}. Dịch vụ: ${srvNames}. Tiệm giữ lịch tối đa 15 phút.`,
+                "BEGIN:VALARM",
+                "TRIGGER:-PT60M",
+                "ACTION:DISPLAY",
+                "DESCRIPTION:Sắp đến giờ làm nail tại Bính Boong Beauty!",
+                "END:VALARM",
+                "END:VEVENT",
+                "END:VCALENDAR"
+            ].join("\r\n");
+
+            const blob = new Blob([icsContent], { type: "text/calendar;charset=utf-8" });
+            const a = document.createElement('a');
+            a.href = URL.createObjectURL(blob);
+            a.download = `lich-nail-binh-boong-${lastCreatedTicket.dateCode}.ics`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(a.href);
+            showToast("Đã tải file lịch hẹn cho iPhone (.ics)!");
+        };
+
+        // ==================== TAB & ADMIN ====================
+        window.switchTab = function(tabName) {
+            const btnBooking = document.getElementById('tabBtnBooking');
+            const btnAdmin = document.getElementById('tabBtnAdmin');
+            const viewBooking = document.getElementById('viewBooking');
+            const viewAdmin = document.getElementById('viewAdmin');
+
+            if (tabName === 'booking') {
+                viewBooking.classList.remove('hidden');
+                viewAdmin.classList.add('hidden');
+                btnBooking.className = "flex-1 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 bg-gold-500 text-burgundy-900 shadow";
+                btnAdmin.className = "flex-1 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 text-cream-100 hover:bg-burgundy-800";
+            } else {
+                viewBooking.classList.add('hidden');
+                viewAdmin.classList.remove('hidden');
+                btnAdmin.className = "flex-1 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 bg-gold-500 text-burgundy-900 shadow";
+                btnBooking.className = "flex-1 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2 text-cream-100 hover:bg-burgundy-800";
+                if (isAdminUnlocked) renderAdminAll();
+            }
+        };
+
+        window.unlockAdmin = function() {
+            const pin = document.getElementById('adminPinInput').value.trim();
+            if (pin === ADMIN_PIN) {
+                isAdminUnlocked = true;
+                document.getElementById('adminPinInput').value = "";
+                document.getElementById('adminLockScreen').classList.add('hidden');
+                document.getElementById('adminDashboard').classList.remove('hidden');
+                renderAdminAll();
+                showToast("Đăng nhập quản lý thành công!");
+            } else {
+                showToast("Mã PIN chưa đúng! (Mặc định: 1234)", "error");
+            }
+        };
+
+        window.lockAdmin = function() {
+            isAdminUnlocked = false;
+            document.getElementById('adminLockScreen').classList.remove('hidden');
+            document.getElementById('adminDashboard').classList.add('hidden');
+        };
+
+        window.switchAdminSubTab = function(sub) {
+            const pApp = document.getElementById('adminPanelAppointments');
+            const pSlots = document.getElementById('adminPanelSlots');
+            const bApp = document.getElementById('subTabAppointments');
+            const bSlots = document.getElementById('subTabSlots');
+
+            if (sub === 'appointments') {
+                pApp.classList.remove('hidden');
+                pSlots.classList.add('hidden');
+                bApp.className = "px-3.5 py-2 rounded-xl text-xs font-bold bg-burgundy-700 text-white whitespace-nowrap transition";
+                bSlots.className = "px-3.5 py-2 rounded-xl text-xs font-bold bg-cream-50 text-burgundy-800 border border-burgundy-200 whitespace-nowrap transition";
+            } else {
+                pApp.classList.add('hidden');
+                pSlots.classList.remove('hidden');
+                bSlots.className = "px-3.5 py-2 rounded-xl text-xs font-bold bg-burgundy-700 text-white whitespace-nowrap transition";
+                bApp.className = "px-3.5 py-2 rounded-xl text-xs font-bold bg-cream-50 text-burgundy-800 border border-burgundy-200 whitespace-nowrap transition";
+                renderAdminSlotGrid();
+            }
+        };
+
+        function populateAdminDateSelects() {
+            const fDate = document.getElementById('filterDate');
+            const sDate = document.getElementById('adminSlotDateSelect');
+            const curF = fDate.value || "ALL";
+            const curS = sDate.value || selectedDateCode;
+
+            fDate.innerHTML = `<option value="ALL">Tất cả các ngày Tết</option>` +
+                TET_DATES.map(d => `<option value="${d.code}">${d.lunar} (${d.solar} - ${d.dayName})</option>`).join('');
+            fDate.value = curF;
+
+            sDate.innerHTML = TET_DATES.map(d => `<option value="${d.code}">${d.lunar} (${d.solar} - ${d.dayName})</option>`).join('');
+            sDate.value = curS;
+        }
+
+        function renderAdminStats() {
+            document.getElementById('statPending').textContent = bookings.filter(b => b.status === 'pending').length;
+            document.getElementById('statConfirmed').textContent = bookings.filter(b => b.status === 'confirmed').length;
+            document.getElementById('statNoShow').textContent = bookings.filter(b => b.status === 'no_show').length;
+        }
+
+        window.renderAdminBookings = function() {
+            const dFilter = document.getElementById('filterDate').value;
+            const sFilter = document.getElementById('filterStatus').value;
+            const container = document.getElementById('adminBookingsList');
+
+            const filtered = bookings.filter(b => {
+                const matchD = dFilter === 'ALL' || b.dateCode === dFilter;
+                const matchS = sFilter === 'ALL' || b.status === sFilter;
+                return matchD && matchS;
+            });
+
+            if (filtered.length === 0) {
+                container.innerHTML = `
+                    <div class="bg-cream-50 rounded-2xl p-8 text-center gold-border text-gray-500 text-xs">
+                        <i class="fa-regular fa-calendar-xmark text-2xl text-burgundy-300 mb-2 block"></i>
+                        Chưa có lịch hẹn nào phù hợp với bộ lọc.
+                    </div>
+                `;
+                return;
+            }
+
+            const badges = {
+                pending: { label: "Chờ cọc", cls: "bg-amber-100 text-amber-800 border-amber-300" },
+                confirmed: { label: "Đã nhận cọc", cls: "bg-emerald-100 text-emerald-800 border-emerald-300" },
+                no_show: { label: "Không đến (No-show)", cls: "bg-rose-100 text-rose-800 border-rose-300" }
+            };
+
+            container.innerHTML = filtered.map(b => {
+                const badge = badges[b.status] || badges.pending;
+                const srvText = (b.services || []).map(s => s.name).join(', ');
+                return `
+                    <div class="bg-cream-50 rounded-2xl p-4 shadow-xs gold-border space-y-2.5">
+                        <div class="flex items-start justify-between gap-2">
+                            <div>
+                                <strong class="text-sm text-burgundy-900">${b.name}</strong>
+                                <a href="tel:${b.phone}" class="block text-xs text-burgundy-700 font-medium mt-0.5 hover:underline">
+                                    <i class="fa-solid fa-phone text-[10px] mr-1"></i>${b.phone}
+                                </a>
+                            </div>
+                            <span class="px-2.5 py-1 rounded-full text-[11px] font-bold border ${badge.cls}">
+                                ${badge.label}
+                            </span>
+                        </div>
+
+                        <div class="bg-white p-2.5 rounded-xl border border-burgundy-100 text-xs space-y-1">
+                            <div class="flex justify-between font-semibold text-burgundy-900">
+                                <span><i class="fa-regular fa-clock text-gold-600 mr-1"></i>${b.timeSlot} • ${b.dateLunar} (${b.dateSolar})</span>
+                                <span class="text-burgundy-700">${formatCurrency(b.totalPrice)}</span>
+                            </div>
+                            <p class="text-gray-700">${srvText}</p>
+                            <p class="text-burgundy-800 font-mono text-[11px] bg-burgundy-50 inline-block px-2 py-0.5 rounded">
+                                Mã CK: <strong>${b.memo}</strong>
+                            </p>
+                            ${b.note ? `<p class="text-amber-800 bg-amber-50 px-2 py-1 rounded text-[11px]"><i class="fa-regular fa-note-sticky mr-1"></i>${b.note}</p>` : ''}
+                        </div>
+
+                        <div class="flex flex-wrap gap-1.5 pt-1">
+                            ${b.status !== 'confirmed' ? `
+                                <button onclick="updateBookingStatus('${b.id}', 'confirmed')"
+                                        class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-[11px] font-semibold transition">
+                                    ✓ Đã nhận cọc
+                                </button>` : ''}
+                            ${b.status !== 'no_show' ? `
+                                <button onclick="updateBookingStatus('${b.id}', 'no_show')"
+                                        class="px-3 py-1.5 rounded-lg bg-rose-600 hover:bg-rose-700 text-white text-[11px] font-semibold transition">
+                                    Khách không đến (No-show)
+                                </button>` : ''}
+                            <button onclick="cancelAndDeleteBooking('${b.id}')"
+                                    class="px-3 py-1.5 rounded-lg bg-gray-200 hover:bg-red-100 hover:text-red-700 text-gray-800 text-[11px] font-semibold transition">
+                                ✕ Hủy & Mở lại giờ
+                            </button>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        };
+
+        window.updateBookingStatus = async function(bookingId, newStatus) {
+            try {
+                if (useCloudStorage && currentUser && db) {
+                    const ref = doc(db, 'artifacts', appId, 'public', 'data', 'bookings', bookingId);
+                    await updateDoc(ref, { status: newStatus });
+                } else {
+                    const idx = bookings.findIndex(b => b.id === bookingId);
+                    if (idx !== -1) bookings[idx].status = newStatus;
+                    refreshAllUI();
+                }
+                showToast(newStatus === 'confirmed' ? "Đã xác nhận nhận cọc!" : "Đã đánh dấu Khách không đến!");
+            } catch (err) {
+                console.error(err);
+                showToast("Lỗi khi cập nhật trạng thái!", "error");
+            }
+        };
+
+        window.cancelAndDeleteBooking = async function(bookingId) {
+            const ok = await showConfirmDialog("Hủy lịch hẹn này và mở lại khung giờ ngay cho khách khác đặt?");
+            if (!ok) return;
+
+            try {
+                if (useCloudStorage && currentUser && db) {
+                    const ref = doc(db, 'artifacts', appId, 'public', 'data', 'bookings', bookingId);
+                    await deleteDoc(ref);
+                } else {
+                    bookings = bookings.filter(b => b.id !== bookingId);
+                    refreshAllUI();
+                }
+                showToast("Đã hủy lịch và mở lại khung giờ!");
+            } catch (err) {
+                console.error(err);
+                showToast("Không thể hủy lịch!", "error");
+            }
+        };
+
+        window.renderAdminSlotGrid = function() {
+            const dateCode = document.getElementById('adminSlotDateSelect').value;
+            const container = document.getElementById('adminSlotGrid');
+
+            container.innerHTML = TIME_SLOTS.map(slot => {
+                const key = `${dateCode}_${slot}`;
+                const isManuallyBlocked = !!blockedSlots[key];
+                const hasBooking = bookings.some(b => b.dateCode === dateCode && b.timeSlot === slot);
+
+                if (hasBooking) {
+                    return `
+                        <div class="p-3 rounded-xl bg-burgundy-100 border border-burgundy-300 text-center">
+                            <strong class="block text-sm text-burgundy-900">${slot}</strong>
+                            <span class="block text-[10px] font-semibold text-burgundy-700 mt-0.5">Đã có khách đặt</span>
+                        </div>
+                    `;
+                }
+
+                return `
+                    <button type="button" onclick="toggleBlockSlot('${dateCode}', '${slot}')"
+                            class="p-3 rounded-xl border text-center transition ${
+                                isManuallyBlocked
+                                ? 'bg-red-50 border-red-300 text-red-800'
+                                : 'bg-emerald-50 border-emerald-300 text-emerald-800'
+                            }">
+                        <strong class="block text-sm">${slot}</strong>
+                        <span class="block text-[10px] font-bold mt-0.5">
+                            ${isManuallyBlocked ? '<i class="fa-solid fa-lock mr-1"></i>Đang khóa' : '<i class="fa-solid fa-lock-open mr-1"></i>Đang mở'}
+                        </span>
+                    </button>
+                `;
+            }).join('');
+        };
+
+        window.toggleBlockSlot = async function(dateCode, slot) {
+            const key = `${dateCode}_${slot}`;
+            const currentlyBlocked = !!blockedSlots[key];
+
+            try {
+                if (useCloudStorage && currentUser && db) {
+                    const ref = doc(db, 'artifacts', appId, 'public', 'data', 'blockedSlots', key);
+                    await setDoc(ref, { blocked: !currentlyBlocked, dateCode, slot });
+                } else {
+                    if (currentlyBlocked) delete blockedSlots[key];
+                    else blockedSlots[key] = true;
+                    refreshAllUI();
+                }
+                showToast(!currentlyBlocked ? `Đã khóa khung giờ ${slot}` : `Đã mở lại khung giờ ${slot}`);
+            } catch (err) {
+                console.error(err);
+                showToast("Lỗi khi đổi trạng thái khung giờ!", "error");
+            }
+        };
+
+        function renderAdminAll() {
+            populateAdminDateSelects();
+            renderAdminStats();
+            renderAdminBookings();
+            renderAdminSlotGrid();
+        }
+
+        function refreshAllUI() {
+            renderServiceList();
+            renderDateStrip();
+            renderTimeSlots();
+            updateBookingSummary();
+            if (isAdminUnlocked) renderAdminAll();
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            refreshAllUI();
+            initAppStorage();
+        });
+    </script>
+</body>
+</html>
